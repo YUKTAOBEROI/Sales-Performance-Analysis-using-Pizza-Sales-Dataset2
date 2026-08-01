@@ -60,7 +60,3 @@ This project analyzes pizza sales data using SQL and Excel to uncover valuable b
 
 
 ---
-
-## 8. 📷 Dashboard Preview
-
-> Add your dashboard screenshot here.
